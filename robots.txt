@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://championveterinarian.github.io/ai-vtuber-toolkit-python-toolkit-for-virtual-avatar-setups/sitemap.xml
